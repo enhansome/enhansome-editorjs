@@ -2996,7 +2996,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-23T15:26:15.355Z",
+    "last_updated": "2026-11-24T15:21:18.401Z",
     "original_repository_info": {
       "archived": false,
       "description": "🤩 A curated list of awesome Editor.js tools, libraries and resources.",
@@ -3008,7 +3008,7 @@
       "open_issues": 26,
       "owner": "editor-js",
       "repo": "awesome-editorjs",
-      "stars": 2893,
+      "stars": 2892,
       "topics": [
         "awesome",
         "awesome-list",
