@@ -77,7 +77,7 @@
                     "id": 447778042,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-24T22:08:02Z",
+                    "last_commit": "2026-11-25T15:59:55Z",
                     "open_issues": 8,
                     "owner": "kommitters",
                     "repo": "editorjs-toggle-block",
@@ -558,7 +558,7 @@
                     "id": 266148127,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-24T23:46:07Z",
+                    "last_commit": "2026-11-25T19:11:37Z",
                     "open_issues": 6,
                     "owner": "kommitters",
                     "repo": "editorjs-inline-image",
@@ -686,7 +686,7 @@
                     "open_issues": 1,
                     "owner": "mdgaziur",
                     "repo": "EditorJS-LaTeX",
-                    "stars": 41,
+                    "stars": 42,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:57:26.604Z"
@@ -1411,7 +1411,7 @@
                 "id": 411740061,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T00:12:01Z",
+                "last_commit": "2026-11-25T21:07:34Z",
                 "open_issues": 15,
                 "owner": "kommitters",
                 "repo": "editorjs-tooltip",
@@ -1870,7 +1870,7 @@
                 "id": 272760205,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-24T19:18:37Z",
+                "last_commit": "2026-11-25T20:11:25Z",
                 "open_issues": 12,
                 "owner": "kommitters",
                 "repo": "editorjs-drag-drop",
@@ -1897,7 +1897,7 @@
                 "id": 271114793,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T00:43:13Z",
+                "last_commit": "2026-11-25T17:28:37Z",
                 "open_issues": 17,
                 "owner": "kommitters",
                 "repo": "editorjs-undo",
@@ -2996,7 +2996,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T15:02:15.744Z",
+    "last_updated": "2026-11-26T14:32:07.705Z",
     "original_repository_info": {
       "archived": false,
       "description": "🤩 A curated list of awesome Editor.js tools, libraries and resources.",
