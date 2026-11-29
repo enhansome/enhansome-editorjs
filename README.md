@@ -4,7 +4,7 @@
 
 > A curated list of awesome Editor.js tools, libraries and resources.
 
-Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,206 | 🐛 103 | 📅 2026-09-02 list. Feel free to improve this list by contributing!
+Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,751 | 🐛 103 | 📅 2026-09-02 list. Feel free to improve this list by contributing!
 
 ## Contents
 
@@ -71,16 +71,16 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,206 |
 
 #### Lists
 
-* [@editorjs/list](https://github.com/editor-js/list) ⭐ 76 | 🐛 18 | 🌐 TypeScript | 📅 2025-11-15 — ordered or unordered (bulleted) lists
-* [@editorjs/nested-list](https://github.com/editor-js/nested-list) ⭐ 76 | 🐛 18 | 🌐 TypeScript | 📅 2025-11-15 — Multi-leveled lists
+* [@editorjs/list](https://github.com/editor-js/list) ⭐ 76 | 🐛 19 | 🌐 TypeScript | 📅 2025-11-15 — ordered or unordered (bulleted) lists
+* [@editorjs/nested-list](https://github.com/editor-js/nested-list) ⭐ 76 | 🐛 19 | 🌐 TypeScript | 📅 2025-11-15 — Multi-leveled lists
 * [@editorjs/checklist](https://github.com/editor-js/checklist) ⭐ 68 | 🐛 15 | 🌐 JavaScript | 📅 2024-11-13 — checklists for your texts
 * [@calumk/editorjs-nested-checklist](https://github.com/calumk/editorjs-nested-checklist) ⭐ 11 | 🐛 0 | 🌐 JavaScript | 📅 2023-07-24 — Nested Checklists for your texts
 
 #### Media & Embed
 
 * [@editorjs/image](https://github.com/editor-js/image) ⭐ 283 | 🐛 133 | 🌐 TypeScript | 📅 2025-07-01 — image block
-* [@editorjs/embed](https://github.com/editor-js/embed) ⭐ 159 | 🐛 53 | 🌐 TypeScript | 📅 2026-04-10 — pasted patterns handling and inserts iframe with embedded content
-* [editorjs-inline-image](https://github.com/kommitters/editorjs-inline-image) ⭐ 113 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-28 — embed images from image files, URLs or Unsplash
+* [@editorjs/embed](https://github.com/editor-js/embed) ⭐ 158 | 🐛 53 | 🌐 TypeScript | 📅 2026-04-10 — pasted patterns handling and inserts iframe with embedded content
+* [editorjs-inline-image](https://github.com/kommitters/editorjs-inline-image) ⭐ 112 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-28 — embed images from image files, URLs or Unsplash
 * [@editorjs/link](https://github.com/editor-js/link) ⭐ 102 | 🐛 32 | 🌐 JavaScript | 📅 2024-07-01 — link with preview
 * [@editorjs/attaches](https://github.com/editor-js/attaches) ⭐ 74 | 🐛 18 | 🌐 JavaScript | 📅 2025-10-16 — attach files to your article
 * [@editorjs/simple-image](https://github.com/editor-js/simple-image) ⭐ 68 | 🐛 35 | 🌐 JavaScript | 📅 2023-11-18 — add images to article by pasting image URLs. no server-side uploader required
@@ -88,7 +88,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,206 |
 * [mdgaziur/EditorJS-LaTeX](https://github.com/mdgaziur/EditorJS-LaTeX) ⭐ 42 | 🐛 1 | 🌐 JavaScript | 📅 2025-05-17 — LaTeX block support for EditorJS
 * [naduma/editorjs-mermaid](https://github.com/naduma/editorjs-mermaid) ⭐ 27 | 🐛 2 | 🌐 JavaScript | 📅 2022-07-15 — Mermaid Block for Editor.js
 * [VolgaIgor/editorjs-gallery](https://github.com/VolgaIgor/editorjs-gallery) ⭐ 16 | 🐛 1 | 🌐 JavaScript | 📅 2024-06-13 — Gallery Block with multiloading and sorting
-* [simple-image-editorjs](https://github.com/PaulKinlan/simple-image) ⭐ 12 | 🐛 15 | 🌐 JavaScript | 📅 2023-01-04 — fork of the SimpleImage repository. It adds in extra functionality such as a toolbar to add images (rather than just drag and drop) and uses blob URL's to improve memory usage
+* [simple-image-editorjs](https://github.com/PaulKinlan/simple-image) ⭐ 12 | 🐛 16 | 🌐 JavaScript | 📅 2026-11-29 — fork of the SimpleImage repository. It adds in extra functionality such as a toolbar to add images (rather than just drag and drop) and uses blob URL's to improve memory usage
 * [renanrider/editorjs-audio-player](https://github.com/renanrider/editorjs-audio-player) ⭐ 10 | 🐛 0 | 🌐 JavaScript | 📅 2023-11-16 - Simple Audio Tool, works only with pasted URLs with audio src and requires no server-side uploader.
 * [editorjs-drawing-tool](https://github.com/blade47/editorjs-drawing-tool) ⭐ 9 | 🐛 0 | 🌐 TypeScript | 📅 2025-03-29 - Drawing Tool for Editor.js
 * [image-with-link](https://github.com/kaaaaaaaaaaai/image-with-link) ⭐ 7 | 🐛 0 | 🌐 JavaScript | 📅 2024-04-16 - upload image with link. forked by official image plugin
@@ -103,7 +103,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,206 |
 
 #### Table
 
-* [@editorjs/table](https://github.com/editor-js/table) ⭐ 147 | 🐛 55 | 🌐 JavaScript | 📅 2026-08-17 — table constructor tool
+* [@editorjs/table](https://github.com/editor-js/table) ⭐ 146 | 🐛 55 | 🌐 JavaScript | 📅 2026-08-17 — table constructor tool
 * [editorjs-table](https://github.com/4rw44z/editorjs-table) ⭐ 47 | 🐛 13 | 🌐 CSS | 📅 2024-06-04 - Table contructor tool with great editing row/column options.
 
 #### Chart
@@ -127,9 +127,9 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,206 |
 
 #### Layout
 
-* [@calumk/editorjs-columns](https://github.com/calumk/editorjs-columns) ⭐ 141 | 🐛 11 | 🌐 JavaScript | 📅 2026-04-02 — Multi-Column Layout tool, using nested editorJs Instances
+* [@calumk/editorjs-columns](https://github.com/calumk/editorjs-columns) ⭐ 140 | 🐛 11 | 🌐 JavaScript | 📅 2026-04-02 — Multi-Column Layout tool, using nested editorJs Instances
 * [editorjs-layout](https://github.com/hata6502/editorjs-layout) ⭐ 82 | 🐛 5 | 🌐 TypeScript | 📅 2023-06-01 — Layout block tool for Editor.js.
-* [editorjs-collapsible-block](https://github.com/sebmeister2077/editorjs-accordion) ⭐ 2 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-06 — Accordion-like block tool that manages collapsing of the next blocks.
+* [editorjs-collapsible-block](https://github.com/sebmeister2077/editorjs-accordion) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2025-09-06 — Accordion-like block tool that manages collapsing of the next blocks.
 
 ### Inline Tools
 
@@ -190,8 +190,8 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,206 |
 * [editorjs-blocks-react-renderer](https://github.com/moveyourdigital/editorjs-blocks-react-renderer) ⭐ 147 | 🐛 32 | 🌐 TypeScript | 📅 2025-05-12 - React component to render blocks to semantic HTML5 tags
 * [@stfy/react-editor.js](https://github.com/stfy/react-editor.js) ⭐ 129 | 🐛 24 | 🌐 TypeScript | 📅 2023-01-03 — React wrapper component for Editor.js
 * [editorjs-react](https://github.com/etozhealkhipce/editorjs-react) ⭐ 12 | 🐛 3 | 🌐 TypeScript | 📅 2023-09-16 — Editor.js React parser to parse Editor.js data to JSX components
-* [editorjs-react-parser](https://github.com/cevinw/editorjs-react-parser) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2025-06-15 - Parse Editor.js data to semantic html tags with syntax highlighting and [@calumk/editorjs-columns](https://github.com/calumk/editorjs-columns) ⭐ 141 | 🐛 11 | 🌐 JavaScript | 📅 2026-04-02 support
-* [editorjs-antd-renderer](https://github.com/gosvoh/editorjs-antd-renderer) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-28 — Render Editor.js data to React [Ant Design](https://github.com/ant-design/ant-design) ⭐ 100,409 | 🐛 1,156 | 🌐 TypeScript | 📅 2026-11-28 components
+* [editorjs-react-parser](https://github.com/cevinw/editorjs-react-parser) ⭐ 12 | 🐛 0 | 🌐 TypeScript | 📅 2025-06-15 - Parse Editor.js data to semantic html tags with syntax highlighting and [@calumk/editorjs-columns](https://github.com/calumk/editorjs-columns) ⭐ 140 | 🐛 11 | 🌐 JavaScript | 📅 2026-04-02 support
+* [editorjs-antd-renderer](https://github.com/gosvoh/editorjs-antd-renderer) ⭐ 3 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-28 — Render Editor.js data to React [Ant Design](https://github.com/ant-design/ant-design) ⭐ 100,422 | 🐛 1,155 | 🌐 TypeScript | 📅 2026-11-29 components
 
 #### React Native
 
@@ -251,7 +251,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,206 |
 
 ### Plugins for CMS
 
-* [Editor.js - Directus Extension](https://github.com/dimitrov-adrian/directus-extension-editorjs-interface) ⭐ 186 | 🐛 12 | 🌐 CSS | 📅 2023-04-17 - Add an Editor.js interface to [Directus](https://github.com/directus/directus) ⭐ 38,729 | 🐛 357 | 🌐 TypeScript | 📅 2026-11-27
+* [Editor.js - Directus Extension](https://github.com/dimitrov-adrian/directus-extension-editorjs-interface) ⭐ 186 | 🐛 12 | 🌐 CSS | 📅 2023-04-17 - Add an Editor.js interface to [Directus](https://github.com/directus/directus) ⭐ 38,747 | 🐛 358 | 🌐 TypeScript | 📅 2026-11-27
 * [Strapi-EditorJS](https://github.com/melishev/strapi-plugin-react-editorjs) ⚠️ Archived - Replace [Strapi](https://strapi.io) default WYSIWYG editor with Editor.js.
 * [Cotonti CMF Editor.js plugin](https://github.com/Edd-G/cot-editorjs) ⭐ 4 | 🐛 1 | 🌐 PHP | 📅 2024-04-14 - Content editor plugin for [Cotonti CMF](https://www.cotonti.com)
 * [Front Editor](https://wpfronteditor.com/) - Front Editor plugin for [WordPress](https://wordpress.com)
@@ -306,4 +306,4 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,206 |
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
