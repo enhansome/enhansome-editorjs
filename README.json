@@ -742,14 +742,14 @@
                   "description": "fork of the SimpleImage repository. It adds in extra functionality such as a toolbar to add images (rather than just drag and drop) and uses blob URL's to improve memory usage",
                   "children": [],
                   "repo_info": {
-                    "archived": false,
+                    "archived": true,
                     "description": null,
                     "homepage": null,
                     "id": 232529068,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T13:28:36Z",
-                    "open_issues": 16,
+                    "last_commit": "2026-11-29T18:14:34Z",
+                    "open_issues": 13,
                     "owner": "PaulKinlan",
                     "repo": "simple-image",
                     "stars": 12,
@@ -1411,7 +1411,7 @@
                 "id": 411740061,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:02:21Z",
+                "last_commit": "2026-11-30T10:58:52Z",
                 "open_issues": 15,
                 "owner": "kommitters",
                 "repo": "editorjs-tooltip",
@@ -1870,7 +1870,7 @@
                 "id": 272760205,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T17:11:13Z",
+                "last_commit": "2026-11-30T15:14:42Z",
                 "open_issues": 12,
                 "owner": "kommitters",
                 "repo": "editorjs-drag-drop",
@@ -2299,7 +2299,7 @@
                     "open_issues": 2,
                     "owner": "pouchcms",
                     "repo": "sveditorjs",
-                    "stars": 46,
+                    "stars": 47,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:57:26.604Z"
@@ -2930,7 +2930,7 @@
                 "open_issues": 33,
                 "owner": "codex-team",
                 "repo": "codex.docs",
-                "stars": 846,
+                "stars": 847,
                 "topics": [
                   "docs",
                   "editorjs",
@@ -2996,7 +2996,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T13:50:12.230Z",
+    "last_updated": "2026-11-30T16:16:09.877Z",
     "original_repository_info": {
       "archived": false,
       "description": "🤩 A curated list of awesome Editor.js tools, libraries and resources.",
@@ -3005,7 +3005,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-10-20T20:39:08Z",
-      "open_issues": 28,
+      "open_issues": 29,
       "owner": "editor-js",
       "repo": "awesome-editorjs",
       "stars": 2890,
